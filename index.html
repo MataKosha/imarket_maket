@@ -110,7 +110,7 @@ h2::before{content:"";display:block;width:40px;height:2px;background:var(--gold)
 .p:nth-child(2){animation-delay:.05s}.p:nth-child(3){animation-delay:.1s}.p:nth-child(4){animation-delay:.15s}.p:nth-child(n+5){animation-delay:.2s}
 @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 @media(hover:hover){.p:hover{transform:translateY(-6px);box-shadow:0 2px 4px rgba(0,0,0,.05),0 22px 44px rgba(0,0,0,.12)}}
-.pimg{background:#f5f5f7;border-radius:20px;aspect-ratio:1.07/1;display:grid;place-items:center;overflow:hidden}
+.pimg{background:#f5f5f7;border-radius:20px;aspect-ratio:1.07/1;display:grid;place-items:center;overflow:hidden;padding:10px}
 .pimg img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;transition:filter .25s ease,opacity .2s ease}
 .p h3{font-size:16px;letter-spacing:-.02em;margin-top:12px;line-height:1.2}.p .d{font-size:12px;color:var(--mut);margin-top:3px}
 
@@ -136,7 +136,7 @@ h2::before{content:"";display:block;width:40px;height:2px;background:var(--gold)
 .empty{display:none;padding:22px;margin-top:16px;text-align:center}.empty .btn{margin-top:14px}
 .nof .filters,.nof .search{display:none}
 
-/* compare, installment, tradein, contacts */
+/* compare, installment, contacts */
 .sel2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
 .tbl{margin-top:14px;overflow:hidden;border-radius:24px}.tr{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
 .tr:first-child{border-top:0}.tr>span{grid-column:1/-1;font-size:12px;color:var(--mut);padding:12px 14px 0;text-transform:uppercase;letter-spacing:.04em}
@@ -146,16 +146,11 @@ h2::before{content:"";display:block;width:40px;height:2px;background:var(--gold)
 
 .two{display:grid;gap:22px}
 .red{display:inline-block;font-size:12px;font-weight:700;background:#faf3e6;border:1px solid rgba(169,133,80,.4);color:#7a5f36;border-radius:999px;padding:5px 12px;margin-bottom:10px}
-.calc,form.card{padding:22px}.calc label,form label{display:block;font-size:13px;color:var(--mut);margin:14px 0 6px}
+.calc{padding:22px}.calc label{display:block;font-size:13px;color:var(--mut);margin:14px 0 6px}
 .mo{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.mo .mem{flex:none}
 .res{margin-top:16px;border-radius:16px;background:#fff;border:1px solid rgba(0,0,0,.08);padding:14px;text-align:center}
 .res span{font-size:13px;color:#6e6e73}.res b{display:block;font-size:30px;color:var(--ink);font-weight:900;letter-spacing:-.03em}
 .calc .btn{margin-top:14px;width:100%}
-
-form.card{margin-top:20px;display:grid;gap:12px}
-form label{margin:0 0 6px}
-.tres{margin-top:4px;text-align:center;padding:14px;border-radius:16px;background:#fff;border:1px solid rgba(169,133,80,.4)}
-.tres b{display:block;font-size:26px;color:var(--ink)}.tres small{font-size:12px;color:var(--mut)}
 
 .info{display:grid;gap:12px;margin-top:16px}
 .info .card{padding:14px 16px;display:flex;gap:12px;align-items:flex-start;font-size:14px;color:#6e6e73;border-radius:20px}
@@ -180,9 +175,9 @@ dialog::backdrop{background:rgba(0,0,0,.4)}
 .msec{font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.06em;margin:22px 0 4px}
 
 /* SVG & images */
-.pw{display:grid;place-items:center;overflow:hidden;background:#f5f5f7;border-radius:20px;position:relative}
+.pw{display:grid;place-items:center;overflow:hidden;background:#f5f5f7;border-radius:20px;position:relative;padding:10px}
 .pimg .pw{width:100%;height:100%}
-.pw .pimgx{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;transform:scale(var(--z,1));filter:var(--tint,none);transition:filter .25s ease}
+.pw .pimgx{width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;object-position:center;mix-blend-mode:multiply;transform:scale(calc(var(--z,1) * var(--cz,1)));transform-origin:center;filter:var(--tint,none);transition:filter .25s ease,transform .22s ease}
 .ch .pw,dialog .pw{width:100%;max-width:320px;margin:0 auto;aspect-ratio:1.07/1}
 .ph{width:62px;height:116px;transition:filter .25s ease}
 svg.ph.mac{width:116px;height:84px}svg.ph.ipad{width:82px;height:104px}svg.ph.watch{width:68px;height:96px}svg.ph.pods{width:96px;height:80px}
@@ -203,7 +198,7 @@ svg.ph.mac{width:116px;height:84px}svg.ph.ipad{width:82px;height:104px}svg.ph.wa
  .filters{top:60px}.sec{padding:76px 0}.hero{padding:64px 0 72px}
  .hgrid{grid-template-columns:1.15fr .85fr;align-items:center;gap:64px}
  .grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}.p{padding:18px}
- .perk-grid{grid-template-columns:repeat(4,1fr);gap:20px}.perk{padding:20px;font-size:14px}
+ .perk-grid{grid-template-columns:repeat(5,1fr);gap:16px}.perk{padding:18px;font-size:13px}
  #brList{grid-template-columns:repeat(3,1fr);gap:24px}
  .cats{grid-template-columns:repeat(6,1fr);gap:16px}.cat{min-height:116px;font-size:14px}.cat:hover{transform:translateY(-3px)}
  .two{grid-template-columns:1fr 1fr;align-items:center;gap:48px}
@@ -300,8 +295,8 @@ svg.ph.mac{width:116px;height:84px}svg.ph.ipad{width:82px;height:104px}svg.ph.wa
   .tr > span { font-size: 10px; padding: 10px 10px 0; }
   .tr > b { padding: 4px 8px 10px; font-size: 13px; overflow-wrap: anywhere; }
   .two { gap: 18px; }
-  .calc, form.card { padding: 16px; border-radius: 20px; }
-  .calc label, form label { font-size: 12px; }
+  .calc { padding: 16px; border-radius: 20px; }
+  .calc label { font-size: 12px; }
   .mo { gap: 6px; }
   .mo .mem { min-height: 38px; }
   .res b { font-size: 25px; }
@@ -334,9 +329,8 @@ svg.ph.mac{width:116px;height:84px}svg.ph.ipad{width:82px;height:104px}svg.ph.wa
   .pm-act { margin-left: 0; }
 }
 
-
 /* iMarket hero video showcase */
-.show .pw{aspect-ratio:16/9;background:#08080a;border-radius:26px;overflow:hidden}
+.show .pw{aspect-ratio:16/9;background:#08080a;border-radius:26px;overflow:hidden;padding:0}
 .show .pw::before{display:none}
 .show .pw .hero-video{position:relative;z-index:2;display:block;width:100%;height:100%;min-width:100%;min-height:100%;object-fit:cover;object-position:center;transform:scale(var(--video-z,1));opacity:var(--video-o,1);transform-origin:center;will-change:transform,opacity;border-radius:inherit}
 @media(min-width:900px){.show .pw{aspect-ratio:16/9}.show{padding:22px}}
@@ -357,7 +351,6 @@ svg.ph.mac{width:116px;height:84px}svg.ph.ipad{width:82px;height:104px}svg.ph.wa
 @media(min-width:900px){.show{padding:26px}.show .pw{aspect-ratio:1.02/1}.show .pw img{max-height:390px;object-fit:contain}}
 @media(max-width:600px){.show::after{top:11%;width:78%;left:11%}.show .pw{width:100%;aspect-ratio:4/3;border-radius:20px;clip-path:inset(0 round 20px)}.show .pw .hero-video{object-fit:cover;object-position:center;border-radius:20px}.show .pw img{filter:drop-shadow(0 18px 14px rgba(0,0,0,.13))}}
 @media(prefers-reduced-motion:reduce){.show .pw img{transform:none!important;will-change:auto}}
-
 
 /* Premium intro: product motion first, headline and actions follow */
 .hero{padding:24px 0 42px;overflow:hidden}
@@ -395,7 +388,6 @@ svg.ph.mac{width:116px;height:84px}svg.ph.ipad{width:82px;height:104px}svg.ph.wa
 @media(prefers-reduced-motion:reduce){
  .hgrid>.show,.hgrid>.show .pw .hero-video,.hero-copy{animation:none!important;opacity:1!important;transform:none!important;filter:none!important}
 }
-
 </style>
 </head>
 <body>
@@ -403,7 +395,7 @@ svg.ph.mac{width:116px;height:84px}svg.ph.ipad{width:82px;height:104px}svg.ph.wa
 <header><div class="wrap">
  <div class="bar">
   <a href="#" class="logo"><i>iM</i><div><b>iMarket</b><span id="hdrCity">Астана</span></div></a>
-  <nav class="nav"><a href="#catalog" data-i="nCat"></a><a href="#compare" data-i="nCmp"></a><a href="#tradein" class="ti-only" data-i="nTrade"></a><a href="#branches" data-i="nBr"></a><a href="#contacts" data-i="nCont"></a></nav>
+  <nav class="nav"><a href="#catalog" data-i="nCat"></a><a href="#compare" data-i="nCmp"></a><a href="#branches" data-i="nBr"></a><a href="#contacts" data-i="nCont"></a></nav>
   <div class="hcall">
    <select class="city-sel" id="citySel" aria-label="Город">
     <option value="astana">Астана</option>
@@ -415,7 +407,7 @@ svg.ph.mac{width:116px;height:84px}svg.ph.ipad{width:82px;height:104px}svg.ph.wa
    <button class="ico burger" id="burger" aria-label="Menu">☰</button>
   </div>
  </div>
- <div class="chips"><a class="chip" href="#branches" data-i="nBr"></a><a class="chip" href="#catalog" data-i="nCat"></a><a class="chip" href="#compare" data-i="nCmp"></a><a class="chip ti-only" href="#tradein" data-i="nTrade"></a><a class="chip" href="#contacts" data-i="nCont"></a></div>
+ <div class="chips"><a class="chip" href="#branches" data-i="nBr"></a><a class="chip" href="#catalog" data-i="nCat"></a><a class="chip" href="#compare" data-i="nCmp"></a><a class="chip" href="#contacts" data-i="nCont"></a></div>
 </div></header>
 
 <div class="pm-wrap"><div class="wrap"><div class="pm">
@@ -439,7 +431,7 @@ svg.ph.mac{width:116px;height:84px}svg.ph.ipad{width:82px;height:104px}svg.ph.wa
  </div>
 </div></section>
 
-<section class="perks"><div class="wrap perk-grid"><div class="perk"><b>✓</b><span data-i="pk1"></span></div><div class="perk"><b>✓</b><span data-i="pk2"></span></div><div class="perk"><b>✓</b><span data-i="pk3"></span></div><div class="perk"><b>✓</b><span data-i="pk4"></span></div></div></section>
+<section class="perks"><div class="wrap perk-grid"><div class="perk"><b>✓</b><span data-i="pk1"></span></div><div class="perk"><b>✓</b><span data-i="pk2"></span></div><div class="perk"><b>✓</b><span data-i="pk3"></span></div><div class="perk"><b>✓</b><span data-i="pk4"></span></div><div class="perk"><b>✓</b><span data-i="pk5"></span></div></div></section>
 <section class="sec brsec" id="branches"><div class="wrap"><h2 data-i="brT"></h2><p class="mut" style="margin-top:8px;font-size:15px" data-i="brS"></p><div id="brList"></div></div></section>
 
 <section id="catalog" class="sec alt"><div class="wrap">
@@ -470,17 +462,6 @@ svg.ph.mac{width:116px;height:84px}svg.ph.ipad{width:82px;height:104px}svg.ph.wa
   <div class="res"><span data-i="inPay"></span><b id="calcResult"></b></div>
   <button class="btn b-r" id="askInst" data-i="inBtn"></button>
  </div>
-</div></section>
-
-<section id="tradein" class="sec ti-only"><div class="narrow">
- <h2 style="text-align:center" data-i="trT"></h2><p class="mut" style="text-align:center;font-size:14px;margin-top:8px" data-i="trS"></p>
- <form class="card" id="trForm">
-  <div><label data-i="trModel"></label><select id="trM"></select></div>
-  <div><label data-i="trBat"></label><select id="trB"><option value="1">90–100%</option><option value=".92">80–89%</option><option value=".8">&lt; 80%</option></select></div>
-  <div><label data-i="trCond"></label><select id="trC"></select></div>
-  <div class="tres"><small data-i="trRes"></small><b id="trOut"></b><small data-i="trNote"></small></div>
-  <button class="btn b-b" data-i="trBtn"></button>
- </form>
 </div></section>
 
 <section id="contacts" class="sec alt"><div class="wrap contacts">
@@ -517,7 +498,7 @@ svg.ph.mac{width:116px;height:84px}svg.ph.ipad{width:82px;height:104px}svg.ph.wa
  <button class="mi" data-dev="pods"><em>🎧</em><span data-i="cPods"></span></button>
  <button class="mi" data-dev="acc"><em>🔌</em><span data-i="cAcc"></span></button>
  <div class="msec" data-i="nMore"></div>
- <a class="mi" href="#compare"><span data-i="nCmp"></span></a><a class="mi ti-only" href="#tradein"><span data-i="nTrade"></span></a><a class="mi" href="#branches"><span data-i="nBr"></span></a><a class="mi" href="#contacts"><span data-i="nCont"></span></a>
+ <a class="mi" href="#compare"><span data-i="nCmp"></span></a><a class="mi" href="#branches"><span data-i="nBr"></span></a><a class="mi" href="#contacts"><span data-i="nCont"></span></a>
 </dialog>
 
 <script>
@@ -533,7 +514,6 @@ const CITIES = {
   delivRu: 'доставка по Астане',
   delivKk: 'Астана бойынша жеткізу',
   mapUrl: 'https://go.2gis.com/LWVOI',
-  tradein: true,
   csv: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSHE-Imq7ZklT3HdLa5MZeKPblEDvHZgaKAxtBRxf2IT9J1uGOvzFo7VEHaeCd_L2A-5B951Rdy_z6t/pub?gid=1991692057&single=true&output=csv'
  },
  oral: {
@@ -547,7 +527,6 @@ const CITIES = {
   delivRu: 'доставка по Уральску',
   delivKk: 'Орал бойынша жеткізу',
   mapUrl: 'https://2gis.kz/uralsk',
-  tradein: false,
   csv: 'prices-oral.csv'
  },
  atyr: {
@@ -561,7 +540,6 @@ const CITIES = {
   delivRu: 'доставка по Атырау',
   delivKk: 'Атырау бойынша жеткізу',
   mapUrl: 'https://2gis.kz/atyrau',
-  tradein: false,
   csv: 'prices-atyrau.csv'
  }
 };
@@ -595,6 +573,7 @@ const IMG_18_BL = 'https://api.technodom.kz/f3/api/v1/images/800/800/302624_1.jp
 const IMG_18_WH = 'https://api.technodom.kz/f3/api/v1/images/302606_1.jpg';
 const IMG_18_BK = 'https://api.technodom.kz/f3/api/v1/images/800/800/302621_1.jpg';
 
+/* Коэффициенты масштаба по цветам для выравнивания размера айфонов */
 const BASE_P = [
  {
   id: 'i15', f: 'i15.png', url: KASPI + 'h1d/hfc/86303745998878.jpg?format=gallery-large',
@@ -607,6 +586,7 @@ const BASE_P = [
    yl: KASPI + 'h7a/h3f/86303338397726.jpg?format=gallery-large',
    gr: KASPI + 'h60/h8b/86303348686878.jpg?format=gallery-large'
   },
+  colorScale: { bk: 1, bl: 1, pk: 1, yl: 1, gr: 1 },
   o: [['128GB', 340000, null], ['256GB', 400000, null], ['512GB', null, null]]
  },
  {
@@ -620,6 +600,7 @@ const BASE_P = [
    tl: KASPI + 'h32/h53/87295472402462.png?format=gallery-large',
    pk: SULPAK + 'img_0_77_6568_0_1_DUmssk.webp'
   },
+  colorScale: { bk: 1, wh: 0.9, ul: 1, tl: 1, pk: 0.9 },
   o: [['128GB', 390000, null], ['256GB', 460000, null], ['512GB', null, null]]
  },
  {
@@ -633,6 +614,7 @@ const BASE_P = [
    gr: SULPAK + 'img_0_77_7212_0_1_vlTHJP.webp',
    lv: SULPAK + 'img_0_77_7211_0_1_LnSZIh.jpg'
   },
+  colorScale: { bk: 1, wh: 0.9, bl: 1.04, gr: 0.9, lv: 0.9 },
   o: [['256GB', 470000, 460000], ['512GB', null, null]]
  },
  {
@@ -644,6 +626,7 @@ const BASE_P = [
    nv: KASPI + 'p85/p81/64167660.png?format=gallery-large',
    or: KASPI + 'p41/p88/64170091.png?format=gallery-large'
   },
+  colorScale: { sl: 1.04, nv: 1, or: 1 },
   o: [['256GB', 610000, 565000], ['512GB', 710000, 670000], ['1TB', 810000, 750000]]
  },
  {
@@ -655,6 +638,7 @@ const BASE_P = [
    nv: KASPI + 'pd9/pf2/64169612.png?format=gallery-medium',
    or: KASPI + 'p41/p88/64170091.png?format=gallery-large'
   },
+  colorScale: { sl: 1, nv: 1.04, or: 1 },
   o: [['256GB', 650000, 610000], ['512GB', 770000, 700000], ['1TB', 855000, 785000], ['2TB', 990000, 900000]]
  },
  {
@@ -667,6 +651,7 @@ const BASE_P = [
    wh: IMG_18_WH,
    bk: IMG_18_BK
   },
+  colorScale: { bg: 1, bl: 0.94, wh: 1, bk: 0.94 },
   o: [['256GB', 670000, 650000], ['512GB', 800000, 760000], ['1TB', 1040000, 950000], ['2TB', 1320000, null]]
  },
  {
@@ -679,27 +664,29 @@ const BASE_P = [
    wh: IMG_18_WH,
    bk: IMG_18_BK
   },
+  colorScale: { bg: 1, bl: 0.94, wh: 1, bk: 0.94 },
   o: [['256GB', 770000, 745000], ['512GB', 880000, 850000], ['1TB', 1150000, 1100000], ['2TB', 1430000, 1320000]]
  }
 ];
 
+/* Mac, iPad, Watch, AirPods и аксессуары — из локальной папки img/ */
 const BASE_DEV = [
- {id: 'mba13', f: 'mba13.jpg', url: KASPI + 'p8e/pcc/152749595.png?format=gallery-medium', g: 'mac', n: 'MacBook Air 13" M5', d: '13" · чип M5', cols: ['md', 'st', 'sl', 'sg'], colorImages: {}, o: [['256GB', null, null], ['512GB', null, null], ['1TB', null, null]]},
- {id: 'mba15', f: 'mba15.png', url: KASPI + 'p8e/pcc/152749595.png?format=gallery-medium', g: 'mac', n: 'MacBook Air 15" M5', d: '15" · чип M5', cols: ['md', 'st', 'sl', 'sg'], colorImages: {}, o: [['256GB', null, null], ['512GB', null, null], ['1TB', null, null]]},
- {id: 'mbneo', f: 'mbneo.png', url: KASPI + 'p8e/pcc/152749595.png?format=gallery-medium', g: 'mac', n: 'MacBook Neo', d: '13"', cols: ['sl', 'sg'], colorImages: {}, o: [['256GB', null, null], ['512GB', null, null]]},
- {id: 'mbp14', f: 'mbp14.png', url: KASPI + 'h88/h18/64372891975710.jpg?format=gallery-medium', g: 'mac', n: 'MacBook Pro 14" M5', d: '14" · чип M5', cols: ['bk', 'sl'], colorImages: {}, o: [['512GB', null, null], ['1TB', null, null], ['2TB', null, null]]},
- {id: 'ipad11', f: 'ipad11.png', url: KASPI + 'p23/pc7/37134129.png?format=gallery-large', g: 'ipad', n: 'iPad 11" (A16)', d: '11" · чип A16', cols: ['sl', 'bl', 'pk', 'yl'], colorImages: {}, o: [['128GB', null, null], ['256GB', null, null], ['512GB', null, null]]},
- {id: 'ipadair', f: 'ipadair.png', url: KASPI + 'p23/pc7/37134129.png?format=gallery-large', g: 'ipad', n: 'iPad Air 11" M4', d: '11" · чип M4', cols: ['sg', 'st', 'bl'], colorImages: {}, o: [['128GB', null, null], ['256GB', null, null], ['512GB', null, null], ['1TB', null, null]]},
- {id: 'ipadpro', f: 'ipadpro.png', url: KASPI + 'hac/h79/86056599322654.jpg?format=gallery-large', g: 'ipad', n: 'iPad Pro 11" M5', d: '11" · чип M5', cols: ['bk', 'sl'], colorImages: {}, o: [['256GB', null, null], ['512GB', null, null], ['1TB', null, null], ['2TB', null, null]]},
- {id: 'aws11', f: 'aws11.png', url: KASPI + 'he4/hb2/63895429578782.jpg?format=gallery-medium', g: 'watch', n: 'Apple Watch Series 11', d: '42 / 46 мм', cols: ['bk', 'sl', 'gd'], colorImages: {}, o: [['42 mm', null, null], ['46 mm', null, null]]},
- {id: 'awse3', f: 'awse3.png', url: KASPI + 'he4/hb2/63895429578782.jpg?format=gallery-medium', g: 'watch', n: 'Apple Watch SE 3', d: '40 / 44 мм', cols: ['md', 'st', 'sl'], colorImages: {}, o: [['40 mm', null, null], ['44 mm', null, null]]},
- {id: 'awu3', f: 'awu3.png', url: KASPI + 'he4/hb2/63895429578782.jpg?format=gallery-medium', g: 'watch', n: 'Apple Watch Ultra 3', d: '49 мм · титан', cols: ['nt', 'bk'], colorImages: {}, o: [['49 mm', null, null]]},
- {id: 'app3', f: 'app3.png', url: KASPI + 'he9/h26/63785535209502.jpg?format=gallery-large', g: 'pods', n: 'AirPods Pro 3', d: 'Шумоподавление', cols: ['wh'], colorImages: {}, o: [['USB-C', null, null]]},
- {id: 'ap4', f: 'ap4.png', url: KASPI + 'he9/h26/63785535209502.jpg?format=gallery-large', g: 'pods', n: 'AirPods 4', d: 'Новое поколение', cols: ['wh'], colorImages: {}, o: [['USB-C', null, null]]},
- {id: 'apmax', f: 'apmax.png', url: KASPI + 'h97/h0d/64141045628958.jpg?format=gallery-large', g: 'pods', n: 'AirPods Max', d: 'Накладные', cols: ['md', 'st', 'bl'], colorImages: {}, o: [['USB-C', null, null]]}
+ {id: 'mba13', f: 'mba13.jpg', url: 'img/mba13.jpg', g: 'mac', n: 'MacBook Air 13" M5', d: '13" · чип M5', cols: ['md', 'st', 'sl', 'sg'], colorImages: {}, o: [['256GB', null, null], ['512GB', null, null], ['1TB', null, null]]},
+ {id: 'mba15', f: 'mba15.png', url: 'img/mba15.png', g: 'mac', n: 'MacBook Air 15" M5', d: '15" · чип M5', cols: ['md', 'st', 'sl', 'sg'], colorImages: {}, o: [['256GB', null, null], ['512GB', null, null], ['1TB', null, null]]},
+ {id: 'mbneo', f: 'mbneo.png', url: 'img/mbneo.png', g: 'mac', n: 'MacBook Neo', d: '13"', cols: ['sl', 'sg'], colorImages: {}, o: [['256GB', null, null], ['512GB', null, null]]},
+ {id: 'mbp14', f: 'mbp14.png', url: 'img/mbp14.png', g: 'mac', n: 'MacBook Pro 14" M5', d: '14" · чип M5', cols: ['bk', 'sl'], colorImages: {}, o: [['512GB', null, null], ['1TB', null, null], ['2TB', null, null]]},
+ {id: 'ipad11', f: 'ipad11.png', url: 'img/ipad11.png', g: 'ipad', n: 'iPad 11" (A16)', d: '11" · чип A16', cols: ['sl', 'bl', 'pk', 'yl'], colorImages: {}, o: [['128GB', null, null], ['256GB', null, null], ['512GB', null, null]]},
+ {id: 'ipadair', f: 'ipadair.png', url: 'img/ipadair.png', g: 'ipad', n: 'iPad Air 11" M4', d: '11" · чип M4', cols: ['sg', 'st', 'bl'], colorImages: {}, o: [['128GB', null, null], ['256GB', null, null], ['512GB', null, null], ['1TB', null, null]]},
+ {id: 'ipadpro', f: 'ipadpro.png', url: 'img/ipadpro.png', g: 'ipad', n: 'iPad Pro 11" M5', d: '11" · чип M5', cols: ['bk', 'sl'], colorImages: {}, o: [['256GB', null, null], ['512GB', null, null], ['1TB', null, null], ['2TB', null, null]]},
+ {id: 'aws11', f: 'aws11.png', url: 'img/aws11.png', g: 'watch', n: 'Apple Watch Series 11', d: '42 / 46 мм', cols: ['bk', 'sl', 'gd'], colorImages: {}, o: [['42 mm', null, null], ['46 mm', null, null]]},
+ {id: 'awse3', f: 'awse3.png', url: 'img/awse3.png', g: 'watch', n: 'Apple Watch SE 3', d: '40 / 44 мм', cols: ['md', 'st', 'sl'], colorImages: {}, o: [['40 mm', null, null], ['44 mm', null, null]]},
+ {id: 'awu3', f: 'awu3.png', url: 'img/awu3.png', g: 'watch', n: 'Apple Watch Ultra 3', d: '49 мм · титан', cols: ['nt', 'bk'], colorImages: {}, o: [['49 mm', null, null]]},
+ {id: 'app3', f: 'app3.png', url: 'img/app3.png', g: 'pods', n: 'AirPods Pro 3', d: 'Шумоподавление', cols: ['wh'], colorImages: {}, o: [['USB-C', null, null]]},
+ {id: 'ap4', f: 'ap4.png', url: 'img/ap4.png', g: 'pods', n: 'AirPods 4', d: 'Новое поколение', cols: ['wh'], colorImages: {}, o: [['USB-C', null, null]]},
+ {id: 'apmax', f: 'apmax.png', url: 'img/apmax.png', g: 'pods', n: 'AirPods Max', d: 'Накладные', cols: ['md', 'st', 'bl'], colorImages: {}, o: [['USB-C', null, null]]}
 ];
 
-const BASE_ACC = [{id: 'ad20', f: 'adapter.png', url: KASPI + 'h11/h12/63965037363230.jpg?format=gallery-large', n: 'Адаптер 20W', nk: 'adName', dk: 'adDesc', cols: ['wh'], colorImages: {}, o: [['20W', null, null]]}];
+const BASE_ACC = [{id: 'ad20', f: 'adapter.png', url: 'img/adapter.png', n: 'Адаптер 20W', nk: 'adName', dk: 'adDesc', cols: ['wh'], colorImages: {}, o: [['20W', null, null]]}];
 
 let P = [], DEV = [], ACC = [], ADJ = 0;
 function resetCatalogData() {
@@ -710,35 +697,30 @@ function resetCatalogData() {
 }
 resetCatalogData();
 
-const TI = [['iPhone 11', 100000], ['iPhone 12', 140000], ['iPhone 13', 190000], ['iPhone 14', 240000], ['iPhone 15', 320000], ['iPhone 16', 420000]];
-const TIC = [1, .9, .75];
-
 const T = {
  ru: {
-  top: '463+ отзывов в 2GIS', nCat: 'Каталог', nCmp: 'Сравнение', nTrade: 'Trade-In', nBr: 'Филиалы', nCont: 'Контакты', call: 'Позвонить',
+  top: '463+ отзывов в 2GIS', nCat: 'Каталог', nCmp: 'Сравнение', nBr: 'Филиалы', nCont: 'Контакты', call: 'Позвонить',
   pill: 'Оригинал · Гарантия 1 год', h1: 'iPhone по самым низким ценам', btnCat: 'Смотреть каталог', btnCmp: 'Сравнить модели',
-  s1: '463+ отзывов', s2v: '1 год', s2: 'гарантия', s3: 'рассрочка', s4v: '2 часа',
+  s1: '463+ отзывов', s2v: '1 год', s2: 'гарантия', s3: 'рассрочка', s4v: '1.5 часа',
   brT: 'Наши филиалы', brS: 'Выберите город — цены и контакты обновятся автоматически', astana: 'Астана', oral: 'Уральск (Орал)', atyr: 'Атырау', main: 'Главный магазин', selectCity: 'Выбрать город', selectedCity: 'Выбран',
   catT: 'Каталог', catS: 'Выберите модель, память и цвет. Цена обновится сразу.', search: 'Поиск, например 17 Pro', fAll: 'Все', fBase: 'Базовые', fPro: 'Pro / Pro Max', fSort: 'Сначала дешёвые',
   colLbl: 'Color:', order: 'Заказать', more: 'Подробнее', onreq: 'Цена по запросу', soonP: 'Скоро', buySite: 'Хотите приобрести сайт? Пишите', from: 'от ', mo: '/мес · 12 мес', empty: 'Ничего не нашлось', emptyS: 'Спросите наличие в WhatsApp.', ask: 'Уточнить наличие',
   cmpT: 'Сравнение моделей', cmpS: 'Выберите два iPhone и сравните', spDisp: 'Дисплей', spChip: 'Чип', spCam: 'Основная камера', spHz: 'Частота экрана', spMat: 'Корпус', spBat: 'Батарея', spMem: 'Память', spPrice: 'Цена', al: 'Алюминий', upto: 'до', h: 'ч',
   inT: 'Рассрочка 0-0-12', inSum: 'Сумма покупки, ₸', inTerm: 'Срок, мес', inPay: 'Платёж в месяц', inBtn: 'Рассчитать в WhatsApp',
-  trT: 'Trade-In: обменяйте старый iPhone', trS: 'Оценка за 5 минут в магазине в Астане', trModel: 'Ваша модель', trBat: 'Аккумулятор', trCond: 'Состояние', c: ['Идеальное', 'Есть царапины', 'Трещины / ремонт'], trRes: 'Примерная оценка', trNote: 'Точную цену назовём после осмотра.', trBtn: 'Уточнить цену в WhatsApp',
   coT: 'Приходите в магазин', addr: 'Адрес', hrs: 'Режим работы', phone: 'Телефон / WhatsApp', open2gis: 'Открыть в 2GIS', route: 'Построить маршрут', close: 'Закрыть', cmpW: 'Сравнить', nMenu: 'Меню', nMore: 'Разделы', cIphone: 'iPhone', cIpad: 'iPad', cMac: 'MacBook', cWatch: 'Apple Watch', cPods: 'AirPods', cAcc: 'Аксессуары',
-  pm: 'Нашли дешевле — сделаем ещё дешевле*', pmFoot: '* Действует, если вы нашли такой же товар дешевле в официальном магазине-реселлере. Условия уточняйте у менеджера.', pk1: 'Гарантия 1 год', pk2: 'Настройка и перенос данных', pk3: 'Все телефоны уже с верификацией', pk4: 'Лучшая цена*', showNew: 'Новинка', adName: 'Адаптер питания 20W', adDesc: 'Гарантия 1 год'
+  pm: 'Нашли дешевле — сделаем ещё дешевле*', pmFoot: '* Действует, если вы нашли такой же товар дешевле в официальном магазине-реселлер. Условия уточняйте у менеджера.', pk1: 'Гарантия 1 год', pk2: 'Настройка и перенос данных', pk3: 'Все телефоны уже с верификацией', pk4: 'Лучшая цена*', pk5: 'Есть Trade-In', showNew: 'Новинка', adName: 'Адаптер питания 20W', adDesc: 'Гарантия 1 год'
  },
  kk: {
-  top: '2GIS-те 463+ пікір', nCat: 'Каталог', nCmp: 'Салыстыру', nTrade: 'Trade-In', nBr: 'Филиалдар', nCont: 'Байланыс', call: 'Қоңырау шалу',
+  top: '2GIS-те 463+ пікір', nCat: 'Каталог', nCmp: 'Салыстыру', nBr: 'Филиалдар', nCont: 'Байланыс', call: 'Қоңырау шалу',
   pill: 'Түпнұсқа · 1 жыл кепілдік', h1: 'iPhone ең төмен бағамен', btnCat: 'Каталогты көру', btnCmp: 'Модельдерді салыстыру',
-  s1: '463+ пікір', s2v: '1 жыл', s2: 'кепілдік', s3: 'бөліп төлеу', s4v: '2 сағат',
+  s1: '463+ пікір', s2v: '1 жыл', s2: 'кепілдік', s3: 'бөліп төлеу', s4v: '1.5 сағат',
   brT: 'Біздің филиалдар', brS: 'Қаланы таңдаңыз — бағалар мен байланыс деректері бірден жаңарады', astana: 'Астана', oral: 'Орал', atyr: 'Атырау', main: 'Басты дүкен', selectCity: 'Қаланы таңдау', selectedCity: 'Таңдалды',
   catT: 'Каталог', catS: 'Модель, жад және түсті таңдаңыз. Баға бірден жаңарады.', search: 'Іздеу, мысалы 17 Pro', fAll: 'Барлығы', fBase: 'Базалық', fPro: 'Pro / Pro Max', fSort: 'Алдымен арзандары',
   colLbl: 'Color:', order: 'Тапсырыс', more: 'Толығырақ', onreq: 'Баға сұраныс бойынша', soonP: 'Жақында', buySite: 'Сайт сатып алғыңыз келе ме? Жазыңыз', from: 'бастап ', mo: '/ай · 12 ай', empty: 'Ештеңе табылмады', emptyS: 'Бар-жоғын WhatsApp-та сұраңыз.', ask: 'Нақтылау',
   cmpT: 'Модельдерді салыстыру', cmpS: 'Екі iPhone таңдап салыстырыңыз', spDisp: 'Дисплей', spChip: 'Чип', spCam: 'Негізгі камера', spHz: 'Экран жиілігі', spMat: 'Корпус', spBat: 'Батарея', spMem: 'Жад', spPrice: 'Баға', al: 'Алюминий', upto: 'дейін', h: 'сағ',
   inT: 'Бөліп төлеу 0-0-12', inSum: 'Сатып алу сомасы, ₸', inTerm: 'Мерзімі, ай', inPay: 'Айлық төлем', inBtn: 'WhatsApp-та есептеу',
-  trT: 'Trade-In: ескі iPhone-ды ауыстырыңыз', trS: 'Астанадағы дүкенде 5 минутта бағалаймыз', trModel: 'Сіздің модель', trBat: 'Аккумулятор', trCond: 'Жағдайы', c: ['Мінсіз', 'Сызаттар бар', 'Жарық / жөндеу'], trRes: 'Шамамен баға', trNote: 'Нақты баға қарап шыққаннан кейін айтылады.', trBtn: 'WhatsApp-та нақтылау',
   coT: 'Дүкенге келіңіз', addr: 'Мекенжай', hrs: 'Жұмыс уақыты', phone: 'Телефон / WhatsApp', open2gis: '2GIS-те ашу', route: 'Бағыт салу', close: 'Жабу', cmpW: 'Салыстыру', nMenu: 'Мәзір', nMore: 'Бөлімдер', cIphone: 'iPhone', cIpad: 'iPad', cMac: 'MacBook', cWatch: 'Apple Watch', cPods: 'AirPods', cAcc: 'Аксессуарлар',
-  pm: 'Арзанырақ тапсаңыз — тағы арзандатамыз*', pmFoot: '* Дәл осындай тауарды ресми дүкен-реселлерден арзанырақ тапсаңыз әрекет етеді. Шарттарын менеджерден сұраңыз.', pk1: '1 жыл кепілдік', pk2: 'Баптау және деректерді көшіру', pk3: 'Барлық телефондар верификациядан өткен', pk4: 'Үздік баға*', showNew: 'Жаңалық', adName: 'Қуат адаптері 20W', adDesc: '1 жыл кепілдік'
+  pm: 'Арзанырақ тапсаңыз — тағы арзандатамыз*', pmFoot: '* Дәл осындай тауарды ресми дүкен-реселлерден арзанырақ тапсаңыз әрекет етеді. Шарттарын менеджерден сұраңыз.', pk1: '1 жыл кепілдік', pk2: 'Баптау және деректерді көшіру', pk3: 'Барлық телефондар верификациядан өткен', pk4: 'Үздік баға*', pk5: 'Trade-In бар', showNew: 'Жаңалық', adName: 'Қуат адаптері 20W', adDesc: '1 жыл кепілдік'
  }
 };
 
@@ -768,25 +750,36 @@ const selCol = {};
 const F = { cat: 'all', q: '', asc: false, esim: 0, dev: 'iphone' };
 let months = 12;
 
+const colorZoom = p => {
+ const colIdx = selCol[p.id] || 0;
+ const colKey = p.cols && p.cols[colIdx];
+ return (colKey && p.colorScale && p.colorScale[colKey]) || 1;
+};
+
 const srcs = p => {
  const colIdx = selCol[p.id] || 0;
  const colKey = p.cols && p.cols[colIdx];
  const explicit = (colKey && p.colorImages && p.colorImages[colKey]) || (p.imgs && p.imgs[colIdx]);
- const list = [
-  explicit,
-  p.url,
-  colKey ? `img/${p.id}-${colKey}.png` : null,
-  colKey ? `img/${p.id}-${colKey}.jpg` : null,
-  `img/${p.f || p.id + '.png'}`,
-  p.f || `${p.id}.png`
- ].filter(Boolean);
+ const localImg = p.f ? `img/${p.f}` : `${p.id}.png`;
+ const isLocalDevice = p.g && p.g !== 'base' && p.g !== 'pro';
+ const list = isLocalDevice
+  ? [localImg, p.url, p.f].filter(Boolean)
+  : [
+     explicit,
+     p.url,
+     colKey ? `img/${p.id}-${colKey}.png` : null,
+     colKey ? `img/${p.id}-${colKey}.jpg` : null,
+     localImg,
+     p.f
+    ].filter(Boolean);
  return [...new Set(list)];
 };
 
 const pic = (p, eager = false) => {
  const sList = srcs(p);
  const colKey = p.cols && p.cols[selCol[p.id] || 0];
- return `<span class="pw"><img class="pimgx" style="--z:${p.z || 1}" ${eager ? '' : 'loading="lazy"'} src="${sList[0]}" data-col="${colKey || ''}" alt="${p.n}" onerror="fb(this,'${p.id}')"></span>`;
+ const cz = colorZoom(p);
+ return `<span class="pw"><img class="pimgx" style="--z:${p.z || 1};--cz:${cz}" ${eager ? '' : 'loading="lazy"'} src="${sList[0]}" data-col="${colKey || ''}" alt="${p.n}" onerror="fb(this,'${p.id}')"></span>`;
 };
 
 function fb(el, id) {
@@ -871,9 +864,6 @@ function applyCityUI() {
  $('coMapTitle').textContent = `iMarket (${t(CITY)}) в 2GIS`;
  $('coMapAddr').textContent = L === 'kk' ? c.addrKk : c.addrRu;
  document.querySelectorAll('.js-wa-link').forEach(a => a.href = 'https://wa.me/' + c.wa);
- document.querySelectorAll('.ti-only').forEach(el => {
-  el.style.display = c.tradein ? '' : 'none';
- });
 }
 
 function renderShow() {
@@ -969,10 +959,6 @@ function orderMsg(p) {
 
 const calcSum = () => Math.min(Math.max(parseFloat($('calcPrice').value) || 0, 0), 5e6);
 function calc() { $('calcResult').textContent = fmt(Math.round(calcSum() / months)); }
-function trade() {
- const v = TI[$('trM').selectedIndex][1] * parseFloat($('trB').value) * TIC[$('trC').selectedIndex];
- $('trOut').textContent = '≈ ' + fmt(Math.round(v / 5000) * 5000);
-}
 
 function applyLang() {
  document.documentElement.lang = L === 'kk' ? 'kk' : 'ru';
@@ -983,10 +969,7 @@ function applyLang() {
  selOpts[0].textContent = t('astana');
  selOpts[1].textContent = t('oral');
  selOpts[2].textContent = t('atyr');
- const keep = [$('trC').selectedIndex];
- $('trC').innerHTML = t('c').map(c => `<option>${c}</option>`).join('');
- $('trC').selectedIndex = Math.max(0, keep[0]);
- applyCityUI(); renderBr(); renderShow(); renderGrid(); renderCmp(); calc(); trade();
+ applyCityUI(); renderBr(); renderShow(); renderGrid(); renderCmp(); calc();
 }
 
 function switchCity(newCity) {
@@ -1007,26 +990,11 @@ function switchCity(newCity) {
 /* Инициализация */
 $('cA').innerHTML = $('cB').innerHTML = P.map(p => `<option value="${p.id}">${p.n}</option>`).join('');
 $('cA').value = 'i18pm'; $('cB').value = 'i18p';
-$('trM').innerHTML = TI.map(x => `<option>${x[0]}</option>`).join('');
 $('citySel').onchange = e => switchCity(e.target.value);
 document.querySelectorAll('[data-lang]').forEach(b => b.onclick = () => { L = b.dataset.lang; try { localStorage.setItem('lang', L); } catch (e) {} applyLang(); });
 $('cA').onchange = $('cB').onchange = renderCmp;
-['trM', 'trB', 'trC'].forEach(id => $(id).onchange = trade);
 $('calcPrice').oninput = calc;
 $('askInst').onclick = () => wa(curCity().wa, `Рассрочка (${t(CITY)}): ${calcSum()} ₸ / ${months} мес.`);
-$('trForm').onsubmit = e => {
- e.preventDefault();
- const cityGen = CITY === 'astana' ? 'Астане' : CITY === 'oral' ? 'Уральске' : 'Атырау';
- const template = [
-  `Хочу рассчитать Trade-In в ${cityGen}`,
-  'у меня:',
-  `${$('trM').value}:`,
-  'Память:',
-  `Состояние аккумулятора: ${$('trB').selectedOptions[0].text}`,
-  'Цвет:'
- ].join('\n');
- wa(curCity().wa, template);
-};
 $('months').onclick = e => { const b = e.target.closest('.mem'); if (!b) return; months = +b.dataset.m; document.querySelectorAll('#months .mem').forEach(x => x.classList.toggle('on', x === b)); calc(); };
 $('q').oninput = e => { F.q = e.target.value.trim().toLowerCase(); renderGrid(); };
 $('tabs').onclick = e => {
